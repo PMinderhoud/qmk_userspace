@@ -64,43 +64,19 @@ const uint32_t unicode_map[] PROGMEM = {
 
 // clang-format off
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
-    [BASE] = LAYOUT_split_3x6_3(
-  //,-----------------------------------------------------.                    ,-----------------------------------------------------.
-      XXXXXXX,    KC_F,    KC_R,    KC_D,    KC_P,    KC_V,                     TD(TD_Q),    KC_M,    KC_U,    KC_O,    KC_Y, TM_MUTE,
-  //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-     KC_GRAVE,  HOME_S,  HOME_N,  HOME_T,  HOME_C,    KC_B,                       KC_DOT,  HOME_H,  HOME_E,  HOME_A,  HOME_I,KC_SLASH,
-  //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-    OSM(MOD_LSFT),KC_Z,    KC_X,    KC_K,    KC_G,    KC_W,                         KC_J,    KC_L, KC_SCLN, KC_QUOT,KC_COMMA, KC_BSLS,
-  //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                         L_ES_VST,L_SP_NAV,L_TB_DIA,   L_EN_VST,L_BS_SYM,L_DL_FNC
-                                      //`--------------------------'  `--------------------------'
-
-  ),
-      [NIGHT] = LAYOUT_split_3x6_3(
-  //,-----------------------------------------------------.                    ,-----------------------------------------------------.
-    KC_ESCAPE,    KC_B,    KC_F,    KC_L,    KC_K,TD(TD_Q),                         KC_P,    KC_G,    KC_O,    KC_U,  KC_DOT, TM_MUTE,
-  //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-     KC_GRAVE, HOMEN_N, HOMEN_S, HOMEN_H, HOMEN_T,    KC_M,                         KC_Y, HOMEN_C, HOMEN_A, HOMEN_E,  HOME_I,KC_ENTER,
-  //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-OSM(MOD_LSFT),    KC_X,    KC_V,    KC_J,    KC_D,    KC_Z,                      KC_QUOT,    KC_W, KC_SCLN, KC_QUOT,KC_COMMA, KC_BSLS,
-  //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                    OSM(MOD_LSFT),L_R_NAV,L_TB_DIA,   L_BS_VST,L_SP_SYM,L_DL_FNC
-                                      //`--------------------------'  `--------------------------'
-
-  ),
 // Lesswood layout - https://cyanophage.github.io/playground.html?layout=jyou%3Dxldpz*ciae-khtnsw%27%2C.%3B%2Fqmgfv%5Crb&mode=ergo&lan=dutch&thumb=r
 // Modified variant of Enthium V13 layout for improved performance with dutch while keeping english typing efficient.
 // Home row mods are: C=Ctrl, I=Alt, A=GUI, E=Shift, H=Ctrl, T=Alt, N=GUI, S=Shift
 
         [LESSWOOD] = LAYOUT_split_3x6_3(
   //,-----------------------------------------------------.                    ,-----------------------------------------------------.
-     KC_GRAVE,    KC_J,TD(TD_Y),    KC_O,    KC_U,KC_EQUAL,                     TD(TD_Q),    KC_L,    KC_D,    KC_P,    KC_V, TM_MUTE,
+     KC_ESC,      KC_F,TD(TD_Y),    KC_O,    KC_U,KC_EQUAL,                          KC_Z,    KC_L,    KC_D,    KC_P,    KC_V, TM_MUTE,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-         KC_B,LWHOME_C,LWHOME_I,LWHOME_A,LWHOME_E, KC_MINS,                         KC_K,LWHOME_H,LWHOME_T,LWHOME_N,LWHOME_S,    KC_W,
+      KC_SLSH,LWHOME_C,LWHOME_I,LWHOME_A,LWHOME_E, KC_MINS,                         KC_K,LWHOME_H,LWHOME_T,LWHOME_N,LWHOME_S,    KC_X,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-      KC_BSLS, KC_QUOT,KC_COMMA,  KC_DOT, KC_SCLN, KC_SLSH,                         KC_X,    KC_M,    KC_G,    KC_F,    KC_Z,KC_ENTER,
+      KC_BSLS, KC_QUOT,KC_COMMA,    KC_J, KC_DOT, KC_SCLN,                       TD(TD_Q),    KC_M,    KC_G,    KC_B,    KC_W,KC_ENTER,
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
-                                         L_ES_VST,L_SP_NAV,L_TB_DIA,   L_BS_VST, L_R_SYM,L_DL_FNC
+                                         L_EN_VST,L_SP_NAV,L_TB_DIA,   L_BS_VST, L_R_SYM,L_REP_FNC
                                       //`--------------------------'  `--------------------------'
 
   ),
@@ -122,7 +98,7 @@ OSM(MOD_LSFT),    KC_X,    KC_V,    KC_J,    KC_D,    KC_Z,                     
   //,-----------------------------------------------------.                    ,-----------------------------------------------------.
         QK_LLCK, KC_PERC, KC_PLUS, KC_MINS,  KC_DLR, KC_LCBR,                      KC_RCBR,    KC_7,    KC_8,    KC_9,   KC_AT, KC_COLN,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
-      _______, KC_EXLM, KC_LABK, KC_RABK,SHOME_EQ, KC_LPRN,                      KC_RPRN,    KC_1,    KC_2,    KC_3,    KC_0, KC_QUES,
+      KC_GRAVE, KC_EXLM, KC_LABK, KC_RABK,SHOME_EQ, KC_LPRN,                      KC_RPRN,    KC_1,    KC_2,    KC_3,    KC_0, KC_QUES,
   //|--------+--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------+--------|
       KC_TILD, KC_CIRC, KC_ASTR, KC_SLSH, KC_UNDS, KC_LBRC,                      KC_RBRC,    KC_4,    KC_5,    KC_6,  KC_DOT, _______,
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------+--------|
@@ -138,7 +114,7 @@ OSM(MOD_LSFT),    KC_X,    KC_V,    KC_J,    KC_D,    KC_Z,                     
   //|--------+--------+--------+--------+--------+--------|                    |--------+----------+----------+----------+----------+----------|
       C(KC_Y), C(KC_Z), C(KC_X), C(KC_C), C(KC_V), G(KC_V),                      KC_WSCH,   KC_HOME,   KC_PGDN,   KC_PGUP,    KC_END,S(C(KC_BSLS)),   // nav to start/end of selected bracket
   //|--------+--------+--------+--------+--------+--------+--------|  |--------+--------+----------+----------+----------+----------+----------|
-                                          _______, _______, _______,    KC_ENTER, _______, _______
+                                          _______, _______, _______,    KC_ENTER, _______, L_DL_FNC
                                       //`--------------------------'  `--------------------------'
   ),
 
@@ -158,7 +134,7 @@ OSM(MOD_LSFT),    KC_X,    KC_V,    KC_J,    KC_D,    KC_Z,                     
   //,-----------------------------------------------------.                         ,-----------------------------------------------------.
       QK_BOOT, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                           XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
   //|--------+--------+--------+--------+--------+--------|                         |--------+--------+--------+--------+--------+--------|
-      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, DF(BASE),DF(NIGHT), DF(LESSWOOD), XXXXXXX, XXXXXXX,
+      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                     XXXXXXX, XXXXXXX, XXXXXXX, DF(LESSWOOD), DF(GAME), XXXXXXX,
   //|--------+--------+--------+--------+--------+--------|                         |--------+--------+--------+--------+--------+--------|
       XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                           XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
   //|--------+--------+--------+--------+--------+--------+--------|                |--------+--------+--------+--------+--------+--------+--------|
@@ -177,6 +153,33 @@ OSM(MOD_LSFT),    KC_X,    KC_V,    KC_J,    KC_D,    KC_Z,                     
                                                VS_QACT,VS_ISENSE,VS_COPILOT,     VS_QACT,VS_ISENSE,VS_COPILOT
                                           //`-----------------------------'  `-----------------------------'
   ),
+
+    [MOUSE] = LAYOUT_split_3x6_3(
+  //,-----------------------------------------------------.                         ,-----------------------------------------------------.
+      QK_LLCK, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                            OM_W_U, OM_BTNS, OM_U   , OM_DBLS, OM_FAST, XXXXXXX,
+  //|--------+--------+--------+--------+--------+--------|                         |--------+--------+--------+--------+--------+--------|
+      XXXXXXX, KC_LGUI, KC_LALT, KC_LCTL, KC_LSFT, XXXXXXX,                           OM_W_D , OM_L   , OM_D   , OM_R   , OM_SLOW, XXXXXXX,
+  //|--------+--------+--------+--------+--------+--------|                         |--------+--------+--------+--------+--------+--------|
+      XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,                           OM_RELS, OM_HLDS, OM_SEL1, OM_SEL2, OM_SEL3, XXXXXXX,
+  //|--------+--------+--------+--------+--------+--------+--------|                |--------+--------+--------+--------+--------+--------+--------|
+                                          XXXXXXX, XXXXXXX, XXXXXXX,                  XXXXXXX, XXXXXXX, XXXXXXX
+                                      //`--------------------------'                `--------------------------'
+  ),
+
+// Game layer: alpha rows shifted 1 column right for column-stagger ergonomics.
+// Physical ESDF positions output standard WASD. Numbers row stays unshifted.
+// Left thumb: Ctrl, Space, G (grenade/utility). Right side: passthrough for mouse use.
+    [GAME] = LAYOUT_split_3x6_3(
+  //,-----------------------------------------------------.                         ,-----------------------------------------------------.
+      KC_ESC,     KC_1,    KC_2,    KC_3,    KC_4,    KC_5,                           KC_6,    KC_7,    KC_8,    KC_9,    KC_0, DF(LESSWOOD),
+  //|--------+--------+--------+--------+--------+--------|                         |--------+--------+--------+--------+--------+--------|
+      KC_GRV,   KC_TAB,    KC_Q,    KC_W,    KC_E,    KC_R,                           KC_Y,    KC_U,    KC_I,    KC_O,    KC_P, KC_BSPC,
+  //|--------+--------+--------+--------+--------+--------|                         |--------+--------+--------+--------+--------+--------|
+      KC_LCTL, KC_LSFT,    KC_A,    KC_S,    KC_D,    KC_F,                           KC_H,    KC_J,    KC_K,    KC_L, KC_SCLN, KC_ENT,
+  //|--------+--------+--------+--------+--------+--------+--------|                |--------+--------+--------+--------+--------+--------+--------|
+                                          KC_LALT, KC_SPC,     KC_G,                  KC_T,    KC_B, KC_RSFT
+                                      //`--------------------------'                `--------------------------'
+  ),
 };
 // clang-format on
 
@@ -186,29 +189,25 @@ enum combos {
   ICIRC,
   OCIRC,
   UCIRC,
-  DBL_QTE,
-  EXCLAMATION,
-  QUESTION,
-  COLON,
-    DBL_QTE_LW,
     EXCLAMATION_LW,
-    QUESTION_LW,
     COLON_LW,
+    DBL_QTE_LW,
+    QUESTION_LW,
+  GRAVE,
   ISNOT,
   DOT_SYM,
   DBL_QTE_SYM,
   ZEROX,
   DBLZERO,
   TRPLZERO,
-  SLASH,
-  BACKSLASH,
   LAMBDA,
   LAMBDABLK,
-  CAPSWORDC,
   CAPSWORDCS,
   HASH,
-  ENTER,
   CAPSWORDCLW,
+  JO,
+  JOU,
+  ESC_LW,
 };
 
 const uint16_t PROGMEM acirc_combo[] = {U_ATREM, U_AAIGU, COMBO_END};
@@ -216,28 +215,24 @@ const uint16_t PROGMEM ecirc_combo[] = {U_ETREM, U_EAIGU, COMBO_END};
 const uint16_t PROGMEM icirc_combo[] = {U_ITREM, U_IAIGU, COMBO_END};
 const uint16_t PROGMEM ocirc_combo[] = {U_OTREM, U_OAIGU, COMBO_END};
 const uint16_t PROGMEM ucirc_combo[] = {U_UTREM, U_UAIGU,  COMBO_END};
-const uint16_t PROGMEM dblqte_combo[] = {KC_SCLN, KC_QUOT, COMBO_END};
-const uint16_t PROGMEM exclamation_combo[] = {KC_SCLN, KC_L, COMBO_END};
-const uint16_t PROGMEM question_combo[] = {KC_K, KC_G, COMBO_END};
-const uint16_t PROGMEM colon_combo[] = {KC_X, KC_K, COMBO_END};
-const uint16_t PROGMEM dblqte_lw_combo[] = {KC_G, KC_F, COMBO_END};
 const uint16_t PROGMEM exclamation_lw_combo[] = {KC_G, KC_M, COMBO_END};
-const uint16_t PROGMEM question_lw_combo[] = {KC_DOT, KC_SCLN, COMBO_END};
-const uint16_t PROGMEM colon_lw_combo[] = {KC_COMMA, KC_DOT, COMBO_END};
+const uint16_t PROGMEM colon_lw_combo[]   = {KC_COMMA, KC_J,    COMBO_END};
+const uint16_t PROGMEM dblqte_lw_combo[] = {KC_G, KC_B, COMBO_END};
+const uint16_t PROGMEM question_lw_combo[] = {KC_J,     KC_DOT,  COMBO_END};
+const uint16_t PROGMEM grave_combo[] = {KC_QUOT,KC_COMMA, COMBO_END};
 const uint16_t PROGMEM notnull_combo[] = {KC_EXLM, SHOME_EQ, COMBO_END};
 const uint16_t PROGMEM dotsym_combo[] = {KC_6, KC_DOT, COMBO_END};
 const uint16_t PROGMEM dblqtesym_combo[] = {KC_5, KC_6, COMBO_END};
 const uint16_t PROGMEM zerox_combo[] = {KC_1, KC_2, COMBO_END};
 const uint16_t PROGMEM doublezero_combo[] = {KC_3, KC_0, COMBO_END};
 const uint16_t PROGMEM triplezero_combo[] = {KC_2, KC_3, KC_0, COMBO_END};
-const uint16_t PROGMEM slash_combo[] = {KC_Z, KC_X, COMBO_END};
-const uint16_t PROGMEM backslash_combo[] = {KC_QUOT,KC_COMMA, COMBO_END};
 const uint16_t PROGMEM lambda_combo[] = {SHOME_EQ,KC_RABK, COMBO_END};             // = >
 const uint16_t PROGMEM lambdablk_combo[] = {SHOME_EQ,KC_RABK,KC_LABK, COMBO_END};  // = > <
-const uint16_t PROGMEM capswd_combo[] = {HOME_C,HOME_H, COMBO_END};
 const uint16_t PROGMEM capswdlw_combo[] = {LWHOME_E,LWHOME_H, COMBO_END};
 const uint16_t PROGMEM hash_combo[] = {SHOME_EQ,KC_DLR, COMBO_END};
-const uint16_t PROGMEM enterlw_combo[] = {LWHOME_H,LWHOME_T,LWHOME_N, COMBO_END};
+const uint16_t PROGMEM jo_lw_combo[]    = {TD(TD_Y), KC_O,            COMBO_END};
+const uint16_t PROGMEM jou_lw_combo[]   = {TD(TD_Y), KC_O,    KC_U,    COMBO_END};
+const uint16_t PROGMEM esc_lw_combo[]   = {L_EN_VST, L_SP_NAV,           COMBO_END};
 
 combo_t key_combos[] = {
   [ACIRC] = COMBO(acirc_combo, U_ACIRC),
@@ -245,36 +240,132 @@ combo_t key_combos[] = {
   [ICIRC] = COMBO(icirc_combo, U_ICIRC),
   [OCIRC] = COMBO(ocirc_combo, U_OCIRC),
   [UCIRC] = COMBO(ucirc_combo, U_UCIRC),
-  [DBL_QTE] = COMBO(dblqte_combo, KC_DOUBLE_QUOTE),
-  [EXCLAMATION] = COMBO(exclamation_combo, KC_EXCLAIM),
-  [QUESTION] = COMBO(question_combo, KC_QUESTION),
-  [COLON] = COMBO(colon_combo, KC_COLON),
-    [DBL_QTE_LW] = COMBO(dblqte_lw_combo, KC_DOUBLE_QUOTE),
     [EXCLAMATION_LW] = COMBO(exclamation_lw_combo, KC_EXCLAIM),
-    [QUESTION_LW] = COMBO(question_lw_combo, KC_QUESTION),
     [COLON_LW] = COMBO(colon_lw_combo, KC_COLON),
+  [DBL_QTE_LW] = COMBO(dblqte_lw_combo, KC_DOUBLE_QUOTE),
+  [QUESTION_LW] = COMBO(question_lw_combo, KC_QUESTION),
+  [GRAVE] = COMBO(grave_combo, KC_GRAVE),
   [ISNOT] = COMBO(notnull_combo, PK_ISNOT),
   [DOT_SYM] = COMBO(dotsym_combo, KC_COMMA),
   [DBL_QTE_SYM] = COMBO(dblqtesym_combo, KC_DOUBLE_QUOTE),
   [ZEROX] = COMBO(zerox_combo, PK_ZEROX),
   [DBLZERO] = COMBO(doublezero_combo, PK_DZERO),
   [TRPLZERO] = COMBO(triplezero_combo, PK_TZERO),
-  [SLASH] = COMBO(slash_combo, KC_SLASH),
-  [BACKSLASH] = COMBO(backslash_combo, KC_BACKSLASH),
   [LAMBDA] = COMBO(lambda_combo,PK_LAMBDA),
   [LAMBDABLK] = COMBO(lambdablk_combo,PK_LAMBDABLK),
-  [CAPSWORDC] = COMBO(capswd_combo,CAPSWORD),
   [HASH] = COMBO(hash_combo, PK_HASH),
-  [ENTER] = COMBO(enterlw_combo, KC_ENTER),
   [CAPSWORDCLW] = COMBO(capswdlw_combo,CAPSWORD),
+  [JO]           = COMBO(jo_lw_combo,  PK_JO),
+  [JOU]          = COMBO(jou_lw_combo, PK_JOU),
+  [ESC_LW]       = COMBO(esc_lw_combo, KC_ESC),
 };
+
+// Where each combo works. A combo not listed here works on any layer where its keys exist.
+// GAME turns all combos off so number and letter presses stay plain keys.
+bool combo_should_trigger(uint16_t combo_index, combo_t *combo, uint16_t keycode, keyrecord_t *record) {
+  if (layer_state_is(GAME)) {
+    return false;
+  }
+  switch (combo_index) {
+    case EXCLAMATION_LW:
+    case COLON_LW:
+    case DBL_QTE_LW:
+    case QUESTION_LW:
+    case GRAVE:
+    case CAPSWORDCLW:
+    case ESC_LW:
+    case JO:
+    case JOU:
+      return layer_state_is(LESSWOOD);
+    case DOT_SYM:
+    case DBL_QTE_SYM:
+    case ZEROX:
+    case DBLZERO:
+    case TRPLZERO:
+    case ISNOT:
+    case LAMBDA:
+    case LAMBDABLK:
+    case HASH:
+      return layer_state_is(SYM);
+  }
+  return true;
+}
+
+
+bool remember_last_key_user(uint16_t keycode, keyrecord_t* record,
+                                                        uint8_t* remembered_mods) {
+        if (keycode == PK_REP_FNC) {
+                return false;
+        }
+        return true;
+}
+
+static uint16_t repeat_func_timer;
+static bool repeat_func_was_on;
 
 bool process_record_user(uint16_t keycode, keyrecord_t* record) {
   // Your macros ...
   switch (keycode) {
+    case PK_REP_FNC:
+        if (record->event.pressed) {
+            repeat_func_timer = timer_read();
+            repeat_func_was_on = layer_state_is(FUNC);
+            layer_on(FUNC);
+        } else {
+            if (!repeat_func_was_on) {
+                layer_off(FUNC);
+            }
+            if (timer_elapsed(repeat_func_timer) < TAPPING_TERM) {
+                keyevent_t repeat_event = record->event;
+                repeat_event.pressed = true;
+                repeat_key_invoke(&repeat_event);
+                repeat_event.pressed = false;
+                repeat_key_invoke(&repeat_event);
+            }
+        }
+        return false;
     case PK_HASH:
         if (record->event.pressed) {
             SEND_STRING("#");
+        }
+        break;
+    case PK_JO:
+        if (record->event.pressed) {
+            uint8_t mods = get_mods() | get_oneshot_mods();
+            if (mods & MOD_MASK_SHIFT) {
+                clear_mods();
+                clear_oneshot_mods();
+                SEND_STRING("Jo");
+                set_mods(mods);
+            } else {
+                SEND_STRING("jo");
+            }
+        }
+        break;
+    case PK_JOU:
+        if (record->event.pressed) {
+            uint8_t mods = get_mods() | get_oneshot_mods();
+            if (mods & MOD_MASK_SHIFT) {
+                clear_mods();
+                clear_oneshot_mods();
+                SEND_STRING("Jou");
+                set_mods(mods);
+            } else {
+                SEND_STRING("jou");
+            }
+        }
+        break;
+    case PK_WIJ:
+        if (record->event.pressed) {
+            uint8_t mods = get_mods() | get_oneshot_mods();
+            if (mods & MOD_MASK_SHIFT) {
+                clear_mods();
+                clear_oneshot_mods();
+                SEND_STRING("Wij");
+                set_mods(mods);
+            } else {
+                SEND_STRING("wij");
+            }
         }
         break;
     case PK_SMHAP:
@@ -344,6 +435,11 @@ bool process_record_user(uint16_t keycode, keyrecord_t* record) {
   }
 
   return true;
+}
+
+// LESSWOOD is the layer the keyboard starts on.
+void keyboard_post_init_user(void) {
+  default_layer_set(1UL << LESSWOOD);
 }
 
 // Chordal hold configuration

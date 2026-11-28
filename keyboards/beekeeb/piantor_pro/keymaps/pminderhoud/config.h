@@ -22,6 +22,9 @@
 
 #define CHORDAL_HOLD
 
+// Lets combo_should_trigger() decide per combo (used for the LESSWOOD Esc combo).
+#define COMBO_SHOULD_TRIGGER
+
 // Tap-hold configuration for home row mods.
 #define TAPPING_TERM 200
 #define PERMISSIVE_HOLD
