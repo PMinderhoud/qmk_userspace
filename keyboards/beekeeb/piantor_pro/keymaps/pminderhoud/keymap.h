@@ -3,8 +3,6 @@
 
 // Enums
 enum layers {
-    BASE,
-    NIGHT,
     LESSWOOD,
     DIACRIT,
     SYM,
@@ -32,7 +30,8 @@ enum custom_keycodes {
     PK_HASH,
     PK_JO,
     PK_JOU,
-    PK_WIJ
+    PK_WIJ,
+    PK_REP_FNC
 };
 
 enum unicode_names {
@@ -103,15 +102,6 @@ enum {
 #define HOME_A RALT_T(KC_A)
 #define HOME_I RGUI_T(KC_I)
 
-// Night
-#define HOMEN_N LGUI_T(KC_N)
-#define HOMEN_S LALT_T(KC_S)
-#define HOMEN_H LCTL_T(KC_H)
-#define HOMEN_T LSFT_T(KC_T)
-#define HOMEN_C RSFT_T(KC_C)
-#define HOMEN_E RALT_T(KC_E)
-#define HOMEN_A RCTL_T(KC_A)
-
 // Lesswood layer home keys
 #define LWHOME_C LGUI_T(KC_C)
 #define LWHOME_I LALT_T(KC_I)
@@ -177,6 +167,7 @@ enum {
 #define L_RA_DIA LT(DIACRIT,KC_RALT)
 #define L_TB_FNC LT(FUNC,KC_TAB)
 #define L_DL_FNC LT(FUNC,KC_DEL)
+#define L_REP_FNC PK_REP_FNC
 #define L_TB_DIA LT(DIACRIT,KC_TAB)
 #define L_ES_VST LT(MOUSE,KC_ESC)
 #define L_BS_VST LT(VSTUDIO,KC_BACKSPACE)
